@@ -1,0 +1,9 @@
+.env
+.ipynb_checkpoints/
+__pycache__/
+*.log
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.webm

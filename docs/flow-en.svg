@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="280" height="342" viewBox="0 0 280 342">
+  <title>Microphone or file · ngrok · FastAPI · FFmpeg · 24 kHz · MOSS-TTS 1.5 · WAV / MP3</title>
+  <path d="M140 42V300" stroke="#8192a7" stroke-width="2"/>
+  <g font-family="Arial, sans-serif" text-anchor="middle" font-size="15" font-weight="600" fill="#f8fafc">
+    <rect x="107" y="57" width="66" height="22" rx="11" fill="#12685e"/>
+    <text x="140" y="73" font-size="12">HTTPS</text>
+    <rect x="25" y="2" width="230" height="44" rx="9" fill="#1e293b" stroke="#75859b"/>
+    <text x="140" y="29">Microphone or file</text>
+    <rect x="25" y="92" width="230" height="44" rx="9" fill="#1e293b" stroke="#75859b"/>
+    <text x="140" y="119">ngrok · FastAPI</text>
+    <rect x="25" y="160" width="230" height="44" rx="9" fill="#1e293b" stroke="#75859b"/>
+    <text x="140" y="187">FFmpeg · 24 kHz</text>
+    <rect x="25" y="228" width="230" height="44" rx="9" fill="#1e293b" stroke="#75859b"/>
+    <text x="140" y="255">MOSS-TTS 1.5</text>
+    <rect x="25" y="296" width="230" height="44" rx="9" fill="#a43421" stroke="#75859b"/>
+    <text x="140" y="323">WAV / MP3</text>
+  </g>
+</svg>
