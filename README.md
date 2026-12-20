@@ -3,9 +3,10 @@
 # MOSS-TTS 1.5 · Voice Cloning Studio
 
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kelebek16/moss-tts-1.5-colab-voice-cloning/blob/main/voice_cloning_studio.ipynb)
-![Python](https://img.shields.io/badge/Python-3.12-3776AB)
-![FastAPI](https://img.shields.io/badge/FastAPI-BF16-087F8C)
-![Audio](https://img.shields.io/badge/Audio-WAV%20%2F%20MP3-A43421)
+![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB)
+![API FastAPI](https://img.shields.io/badge/API-FastAPI-087F8C)
+![Weights BF16](https://img.shields.io/badge/Weights-BF16-6750cc)
+![Audio WAV / MP3](https://img.shields.io/badge/Audio-WAV%20%2F%20MP3-A43421)
 
 Record a short voice sample on your phone or upload a file. Type a Turkish sentence, listen to the synthetic voice and save it as WAV or MP3. The Turkish web interface runs on your Colab GPU with [MOSS-TTS v1.5](https://huggingface.co/OpenMOSS-Team/MOSS-TTS-v1.5).
 
