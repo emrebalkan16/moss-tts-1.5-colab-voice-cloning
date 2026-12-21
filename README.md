@@ -2,7 +2,7 @@
 
 # MOSS-TTS 1.5 · Voice Cloning Studio
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Kelebek16/moss-tts-1.5-colab-voice-cloning/blob/main/voice_cloning_studio.ipynb)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/emrebalkan16/moss-tts-1.5-colab-voice-cloning/blob/main/voice_cloning_studio.ipynb)
 ![Python 3.12](https://img.shields.io/badge/Python-3.12-3776AB)
 ![API FastAPI](https://img.shields.io/badge/API-FastAPI-087F8C)
 ![Weights BF16](https://img.shields.io/badge/Weights-BF16-6750cc)
